@@ -18,5 +18,6 @@ Nos reunimos para ver el código de los compañeros los tres, nuestro compañero
 
 
 **NexusAOD** - Samuel(Administrador):
+
 **25/05/2021**
 Lo que hice en solo fue la presentación del equipo, en código me reuní con el compañero para sacar evidencia e imágenes de lo que llevábamos en ese momento al igual que le ayude a revisar el código y a mejorarlo para su correcto funcionamiento menos el ciclo fetch que teníamos esa duda para clase
