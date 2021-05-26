@@ -3,11 +3,13 @@
 **Bitácora de Fase 1**
 
 **En equipo:**
-**22/05/21**
+**22/05/2021**
+**Samuel**
 La primera reunión se tuvo el día sábado a las 7:20 PM, lo que se hablo fue lo que le tocaba a cada integrante del equipo realizar en esta primera fase, se vio el diagrama un poco para entenderlo entre los tres y nos conocimos mejor como compañeros.
 
 
-**24/05/21**
+**24/05/2021**
+**Samuel**
 Nos reunimos para ver el código de los compañeros los tres, nuestro compañero Damián se tuvo que retirar y seguí con el compañero Abraham para revisar el código y poder instanciar todo un poco mas fácil al igual que sacar imágenes y entender el código un poco en su primera fase.
 
 
