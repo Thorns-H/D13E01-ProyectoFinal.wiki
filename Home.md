@@ -2,7 +2,6 @@
 
 **Bitácora de Fase 1**
 
-**En equipo:**
 **22/05/2021**
 **Samuel**
 La primera reunión se tuvo el día sábado a las 7:20 PM, lo que se hablo fue lo que le tocaba a cada integrante del equipo realizar en esta primera fase, se vio el diagrama un poco para entenderlo entre los tres y nos conocimos mejor como compañeros.
